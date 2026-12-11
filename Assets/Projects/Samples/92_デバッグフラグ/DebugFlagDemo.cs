@@ -6,7 +6,7 @@ namespace Projects._92_デバッグフラグ
 {
     /// <summary>
     /// DebugFlag のデモ用スクリプト。
-    /// メニューの Window > MyUtils > Debug Flag Window でフラグを切り替える。
+    /// メニューの Window > MyUtils > Debug でフラグを切り替える。
     /// Flag 1 をオンにするとダメージを受けなくなり、Flag 2 をオンにするとデバッグ用パネルが表示される。
     /// </summary>
     public class DebugFlagDemo : MonoBehaviour

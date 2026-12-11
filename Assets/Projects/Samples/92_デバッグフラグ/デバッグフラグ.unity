@@ -984,7 +984,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\u30E1\u30CB\u30E5\u30FC\u306E Window > MyUtils > Debug Flag Window \u3067\u300110\u500B\u306E\u30D5\u30E9\u30B0\u3092\u5207\u308A\u66FF\u3048\u3089\u308C\u307E\u3059(\u518D\u751F\u4E2D\u3082\u53EF)\u3002\n\u30B9\u30AF\u30EA\u30D7\u30C8\u306B\u306F if (DebugFlag.IsOn(1)) \u3068\u66F8\u304F\u3060\u3051\u3067\u4F7F\u3048\u3001\u30D3\u30EB\u30C9\u3059\u308B\u3068\u5E38\u306B false \u306B\u306A\u308A\u307E\u3059\u3002"
+  m_text: "\u30E1\u30CB\u30E5\u30FC\u306E Window > MyUtils > Debug \u3067\u300110\u500B\u306E\u30D5\u30E9\u30B0\u3092\u5207\u308A\u66FF\u3048\u3089\u308C\u307E\u3059(\u518D\u751F\u4E2D\u3082\u53EF)\u3002\n\u30B9\u30AF\u30EA\u30D7\u30C8\u306B\u306F if (DebugFlag.IsOn(1)) \u3068\u66F8\u304F\u3060\u3051\u3067\u4F7F\u3048\u3001\u30D3\u30EB\u30C9\u3059\u308B\u3068\u5E38\u306B false \u306B\u306A\u308A\u307E\u3059\u3002"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}

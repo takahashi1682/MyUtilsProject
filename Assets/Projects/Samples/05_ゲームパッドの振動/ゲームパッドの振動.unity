@@ -680,6 +680,7 @@ GameObject:
   m_Component:
   - component: {fileID: 499150218}
   - component: {fileID: 499150217}
+  - component: {fileID: 499150219}
   m_Layer: 0
   m_Name: GamepadRumbleDemo
   m_TagString: Untagged
@@ -699,6 +700,23 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d3c0946edac816c448a70ae783b3521b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: "Assembly-CSharp::Projects._05_\u30B2\u30FC\u30E0\u30D1\u30C3\u30C9\u306E\u632F\u52D5.GamepadRumbleDemo"
+  _rumbler: {fileID: 499150219}
+  _pattern:
+  - Low: 1
+    High: 0
+    Seconds: 0.1
+  - Low: 0
+    High: 0
+    Seconds: 0.1
+  - Low: 1
+    High: 0
+    Seconds: 0.1
+  - Low: 0
+    High: 0
+    Seconds: 0.2
+  - Low: 1
+    High: 1
+    Seconds: 0.6
   _statusText: {fileID: 1000000072}
   _motorText: {fileID: 1459689327}
   _lowSlider: {fileID: 1230171143}
@@ -725,6 +743,19 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &499150219
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 499150216}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 911d1125daef78646b0efb983b2f6439, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: MyUtils.Runtime::MyUtils.GamepadRumble.GamepadRumbler
+  IgnoreTimeScale: 1
 --- !u!1 &573201454
 GameObject:
   m_ObjectHideFlags: 0
